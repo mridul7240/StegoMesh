@@ -1,0 +1,4 @@
+cd C:\Users\india\Downloads\stegomesh_python
+.\.venv\Scripts\Activate.ps1
+cd .\stegomesh_python
+python app.py
